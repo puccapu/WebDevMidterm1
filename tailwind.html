@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tailwind</title>
+
+  <style>
+    /* USED CSS STYLE for this unlike the other pages where tailwind ang gi use */
+    body {
+      background-color: #fff0f6;
+      color: #444;
+      font-family: "Poppins", sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+
+  
+    nav {
+      background-color: #f9a8d4;
+      padding: 15px 0;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      margin: 0;
+      padding: 0;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 1.1rem;
+      transition: 0.3s ease;
+    }
+
+    nav a:hover {
+      color: #ffe4ec;
+      text-shadow: 0 0 8px white;
+    }
+
+    header {
+      text-align: center;
+      padding: 80px 20px;
+    }
+
+    header h1 {
+      font-size: 3rem;
+      color: #ec4899;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      font-size: 1.2rem;
+      color: #666;
+    }
+
+  
+    section {
+      background: white;
+      max-width: 800px;
+      margin: 0 auto 50px;
+      padding: 40px;
+      border-radius: 20px;
+      box-shadow: 0 4px 10px rgba(255, 182, 193, 0.3);
+      border: 2px solid #f9a8d4;
+      text-align: center;
+    }
+
+    section h2 {
+      color: #ec4899;
+      margin-bottom: 20px;
+    }
+
+    section span {
+      color: #ec4899;
+      font-weight: 600;
+    }
+
+ 
+    .example-box {
+      background-color: #ffe4ec;
+      border: 1px solid #f9a8d4;
+      padding: 15px;
+      border-radius: 10px;
+      margin: 20px 0;
+      text-align: left;
+      font-size: 0.95rem;
+    }
+
+    .example-box pre {
+      background: white;
+      border-radius: 8px;
+      padding: 10px;
+      overflow-x: auto;
+    }
+
+ 
+    .back-home a {
+      background-color: #ec4899;
+      color: white;
+      padding: 10px 25px;
+      border-radius: 25px;
+      text-decoration: none;
+      font-weight: bold;
+      box-shadow: 0 4px 8px rgba(236, 72, 153, 0.3);
+      transition: 0.3s ease;
+    }
+
+    .back-home a:hover {
+      background-color: #f472b6;
+      transform: scale(1.05);
+    }
+
+   
+    footer {
+      background-color: #f9a8d4;
+      color: white;
+      text-align: center;
+      padding: 15px 0;
+      font-weight: 600;
+      box-shadow: 0 -2px 6px rgba(0, 0, 0, 0.05);
+    }
+  </style>
+</head>
+
+<body>
+  <nav>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="cspage.html">CSS</a></li>
+      <li><a href="git.html">Git</a></li>
+      <li><a href="tailwind.html">Tailwind</a></li>
+    </ul>
+  </nav>
+
+  <header>
+    <h1>Tailwind</h1>
+    <p>Style fast, look cute, and design with ease!</p>
+  </header>
+
+  <section>
+    <h2>What is Tailwind?</h2>
+    <p>
+      Tailwind CSS is a <span>utility-first</span> framework that lets you style directly in your HTML using small reusable classes.
+    </p>
+
+    <div class="example-box">
+      <p><strong>Example:</strong></p>
+      <pre>
+&lt;button class="bg-pink-400 text-white px-4 py-2 rounded-md"&gt;
+  Click Me!
+&lt;/button&gt;
+      </pre>
+    </div>
+
+    <p>No need for long CSS files, just add cute styles right away hehe !!</p>
+
+    <div class="back-home">
+      <a href="index.html">Back to Home</a>
+    </div>
+  </section>
+
+  <footer>
+    <p>Tailwind</p>
+  </footer>
+</body>
+</html>

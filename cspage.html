@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WebDev Blog</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-pink-50 text-gray-800 font-sans">
+
+
+  <nav class="bg-pink-300 text-white p-4 shadow-lg">
+    <ul class="flex justify-center space-x-6 text-lg font-semibold">
+      <li><a href="index.html" class="hover:text-pink-100">Home</a></li>
+      <li><a href="cspage.html" class="hover:text-pink-100">CSS</a></li>
+      <li><a href="git.html" class="hover:text-pink-100">Git</a></li>
+      <li><a href="tailwind.html" class="hover:text-pink-100">Tailwind</a></li>
+  
+    </ul>
+  </nav>
+
+  <header class="text-center py-16">
+    <h1 class="text-5xl font-bold text-pink-600">All About CSS  </h1>
+    <p class="mt-4 text-lg text-gray-600"> Cascading Style Sheets (CSS)</p>
+  </header>
+ 
+
+  <main class="max-w-3xl mx-auto bg-white rounded-2xl shadow-lg p-6 border border-pink-200 mb-10 text-sm">
+    <h2 class="text-2xl font-semibold text-pink-500 mb-6"> CSS Topics</h2>
+
+    <section class="mb-6">
+      <h3 class="text-xl font-bold text-pink-400 mb-2">1. What is CSS?</h3>
+      <p>CSS (Cascading Style Sheets) to change color, fonts, spacing</p>
+    </section>
+
+    <section class="mb-6">
+      <h3 class="text-xl font-bold text-pink-400 mb-2">2. Types of CSS</h3>
+      <ul class="list-disc list-inside">
+        <li><span class="font-semibold">Inline CSS:</span> inside HTML tags using <code>style</code>.</li>
+        <li><span class="font-semibold">Internal CSS:</span> inside a <code>&lt;style&gt;</code> tag in the head.</li>
+        <li><span class="font-semibold">External CSS:</span> the style is in a separate file<code>&lt;link&gt;</code>.</li>
+      </ul>
+    </section>
+
+    <section class="mb-6">
+      <h3 class="text-xl font-bold text-pink-400 mb-2">3. CSS Selectors</h3>
+      <p class="mb-2">Selectors target HTML elements to style them:</p>
+      <ul class="list-disc list-inside">
+        <li><code>p { color: pink; }</code> paragraphs.</li>
+        <li><code>.className { }</code> specific class.</li>
+        <li><code>#idName { }</code> specific ID.</li>
+      </ul>
+    </section>
+
+    <section id="examples" class="mb-6">
+      <h3 class="text-xl font-bold text-pink-400 mb-2">4. Example CSS Styling</h3>
+      <div class="p-4 bg-pink-50 border border-pink-200 rounded-lg">
+        <p class="mb-2">Example code:</p>
+        <pre class="bg-gray-100 p-3 rounded-md overflow-x-auto text-xs"><code>h1 {
+  color: hotpink;
+  text-align: center;
+  font-family: 'Comic Sans MS';
+}</code></pre>
+        <p class="mt-3 mb-1">Result:</p>
+        <h1 class="text-xl text-pink-500 font-bold text-center"> HERE IS THE RESULT ^-^</h1>
+      </div>
+    </section>
+
+    <section class="mb-6">
+      <h3 class="text-xl font-bold text-pink-400 mb-2">5. CSS Box Model</h3>
+      <p>The Box Model shows that every element is a rectangular box with:</p>
+      <ul class="list-disc list-inside">
+        <li>Content</li>
+        <li>Padding</li>
+        <li>Border</li>
+        <li>Margin</li>
+      </ul>
+      <img src="boxemodel.webp" alt="CSS Box Model Diagram" class="rounded-lg shadow-md w-48 mt-4 mx-auto">
+    </section>
+
+    <div class="text-center mt-8">
+      <a href="index.html" class="bg-pink-400 text-white px-5 py-2 rounded-lg hover:bg-pink-500 shadow-md text-sm">← Back to Home</a>
+    </div>
+  </main>
+
+  <footer class="text-center py-3 bg-pink-300 text-white text-sm">
+    <p>CSS</p>
+  </footer>
+
+</body>
+</html>

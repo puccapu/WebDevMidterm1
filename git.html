@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Git - WebDev Blog</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-pink-50 text-gray-800 font-sans">
+
+  <nav class="bg-pink-300 text-white p-4 shadow-lg">
+    <ul class="flex justify-center space-x-6 text-lg font-semibold">
+      <li><a href="index.html" class="hover:text-pink-100">Home</a></li>
+      <li><a href="cspage.html" class="hover:text-pink-100">CSS</a></li>
+      <li><a href="git.html" class="hover:text-pink-100">Git</a></li>
+      <li><a href="tailwind.html" class="hover:text-pink-100">Tailwind</a></li>
+    </ul>
+  </nav>
+
+
+  <header class="text-center py-16">
+    <h1 class="text-5xl font-bold text-pink-600">Learning Git </h1>
+    <p class="mt-4 text-lg text-gray-600">Version control made simple where we <span class="text-pink-500 font-semibold">push</span> and <span class="text-pink-500 font-semibold">pull</span> repositories!</p>
+  </header>
+
+  <section class="max-w-3xl mx-auto bg-white shadow-lg rounded-2xl p-8 mb-10 border border-pink-200">
+    <h2 class="text-3xl font-semibold text-pink-500 mb-4"> What is Git?</h2>
+    <p class="mb-6">Git is a <span class="font-semibold text-pink-400">version control system</span> that helps us keep track of code changes, collaborate with others, and manage projects easily.</p>
+
+    <h3 class="text-2xl font-bold text-pink-400 mb-2"> Push and Pull Repositories</h3>
+    <p class="mb-3">In Git, we usually work with online repositories (like GitHub). When we make updates locally, we can:</p>
+
+    <ul class="list-disc list-inside mb-6">
+      <li><span class="font-semibold text-pink-500">Push</span> — upload our local changes to the remote repository.</li>
+      <li><span class="font-semibold text-pink-500">Pull</span> — download new updates from the remote repository to our local project.</li>
+    </ul>
+
+    <div class="bg-pink-100 border border-pink-300 rounded-lg p-4 mb-6">
+      <p class="text-sm text-gray-700"><span class="font-semibold">Example Commands:</span></p>
+      <pre class="bg-white p-3 rounded-md shadow-sm mt-2 text-gray-800 text-sm">
+git push origin main
+git pull origin main
+      </pre>
+    </div>
+
+    <p class="text-gray-600 mb-6">These commands are useful if you're working with a team wherein you can change some codes and keep the code up to date.</p>
+
+    <div class="text-center">
+      <a href="index.html" class="bg-pink-400 hover:bg-pink-500 text-white px-6 py-2 rounded-full shadow-md transition"> Back to Home</a>
+    </div>
+  </section>
+
+
+  <footer class="text-center py-4 bg-pink-300 text-white">
+    <p>GIT</p>
+  </footer>
+
+</body>
+</html>

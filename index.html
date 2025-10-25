@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WebDev Blog </title>
+
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+
+</head>
+<body class="bg-pink-50 text-gray-800 font-sans">
+
+  
+  <nav class="bg-pink-300 text-white p-4 shadow-lg">
+    <ul class="flex justify-center space-x-6 text-lg font-semibold">
+      <li><a href="#" class="hover:text-pink-100">Home</a></li>
+      <li><a href="#html" class="hover:text-pink-100">HTML</a></li>
+      <li><a href="cspage.html" class="hover:text-pink-100">CSS</a></li>
+      <li><a href="git.html" class="hover:text-pink-100">Git</a></li>
+      <li><a href="tailwind.html" class="hover:text-pink-100">Tailwind</a></li>
+    
+    </ul>
+  </nav>
+
+
+  <header class="text-center py-16">
+    <h1 class="text-5xl font-bold text-pink-600">LEARN ABOUT WEBDEVELOPMENT</h1>
+    <p class="mt-4 text-lg text-gray-600"> CUTE SHORT NOTES FOR WEBDEV!!</p>
+  </header>
+
+
+  <section id="html" class="max-w-4xl mx-auto bg-white shadow-lg rounded-2xl p-8 mb-10 border border-pink-200">
+    <h2 class="text-3xl font-semibold text-pink-500 mb-4">HTML Topics that has been disccussed !!</h2>
+
+
+    <h3 class="text-2xl font-bold text-pink-400 mt-6 mb-2">1. Headings and Paragraphs</h3>
+    <p class="mb-4">HTML allows us to structure content with headings (<code>&lt;h1&gt;</code> to <code>&lt;h6&gt;</code>) and paragraphs (<code>&lt;p&gt;</code>). These tags define the structure of our webpage’s content.</p>
+
+    <h1 class="text-xl font-bold text-gray-700">This is an H1 heading</h1>
+    <h2 class="text-lg text-gray-600">This is an H2 heading</h2>
+    <p class="text-sm text-gray-500">Here we have an example of paragraph !!</p>
+
+
+    <h3 class="text-2xl font-bold text-pink-400 mt-6 mb-2">2. Lists (Ordered & Unordered)</h3>
+    <p class="mb-3">Now we have an EXAMPLE of LIST to keep it more organized !!</p>
+
+    <div class="flex space-x-10">
+      <ul class="list-disc list-inside">
+        <li> Sun </li>
+        <li> Moon </li>
+        <li> Stars </li>
+        <li> Clouds </li>
+        <li> Rainbows </li>
+      </ul>
+
+      <ol class="list-decimal list-inside">
+        <li> One </li>
+        <li> Two </li>
+        <li> Three</li>
+        <li> Four </li>
+        <li> Five </li>
+      </ol>
+    </div>
+
+    
+    <h3 class="text-2xl font-bold text-pink-400 mt-6 mb-2">3. Adding Images</h3>
+    <p class="mb-3">You can insert images with the <code>&lt;img&gt;</code> tag!</p>
+    <img src="HELLO.jpg" alt="hello" class="rounded-lg shadow-md w-48">
+
+
+    <h3 class="text-2xl font-bold text-pink-400 mt-6 mb-2">4. Links</h3>
+    <p class="mb-3">Use <code>&lt;a&gt;</code> tags to link to another page or site:</p>
+    <a href="https://lecarregavini.github.io/web-dev-1/" target="_blank" class="text-pink-500 font-semibold hover:underline">Click this to open the website of sir hehe </a>
+
+    <h3 class="text-2xl font-bold text-pink-400 mt-6 mb-2">5. Tables</h3>
+    <p class="mb-3">Here is an example of a table and what is used in making a table</p>
+
+    <table class="min-w-full text-center border border-pink-300 rounded-lg shadow-sm">
+      <thead class="bg-pink-200">
+        <tr>
+          <th class="p-2 border border-pink-300">Tag</th>
+          <th class="p-2 border border-pink-300">Description</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="p-2 border border-pink-300">&lt;table&gt;</td>
+          <td class="p-2 border border-pink-300">Defines a table</td>
+        </tr>
+        <tr>
+          <td class="p-2 border border-pink-300">&lt;tr&gt;</td>
+          <td class="p-2 border border-pink-300">Table row</td>
+        </tr>
+        <tr>
+          <td class="p-2 border border-pink-300">&lt;td&gt;</td>
+          <td class="p-2 border border-pink-300">Table cell</td>
+        </tr>
+      </tbody>
+    </table>
+
+  
+    <h3 class="text-2xl font-bold text-pink-400 mt-6 mb-2" id="form">6. Forms</h3>
+    <p class="mb-3">Forms collect user input using various controls like text boxes, radio buttons, and submit buttons.</p>
+
+    <form class="space-y-4 max-w-md">
+      <input type="text" placeholder="Enter your name" class="w-full p-2 border border-pink-300 rounded-md">
+      <input type="email" placeholder="Enter your email" class="w-full p-2 border border-pink-300 rounded-md">
+      <textarea placeholder="Your can send a message here !!" class="w-full p-2 border border-pink-300 rounded-md"></textarea>
+      <button type="submit" class="bg-pink-400 text-white px-4 py-2 rounded-md hover:bg-pink-500">Submit </button>
+    </form>
+  </section>
+
+  <section class="text-center mb-10">
+    <h2 class="text-3xl font-semibold text-pink-500 mb-6"> Explore More Topics!</h2>
+    <div class="flex justify-center gap-6">
+      <a href="cspage.html" class="bg-pink-400 hover:bg-pink-500 text-white px-6 py-3 rounded-full shadow-md transition">Learn CSS </a>
+      <a href="git.html" class="bg-pink-400 hover:bg-pink-500 text-white px-6 py-3 rounded-full shadow-md transition">Learn Git </a>
+      <a href="tailwind.html" class="bg-pink-400 hover:bg-pink-500 text-white px-6 py-3 rounded-full shadow-md transition">Learn Tailwind </a>
+    </div>
+  </section>
+ 
+  <footer class="text-center py-4 bg-pink-300 text-white">
+    <p>HTML</p>
+  </footer>
+  
+</body>
+</html>
